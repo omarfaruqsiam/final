@@ -1,0 +1,8 @@
+/*
+  This file is the single global stylesheet, ported almost verbatim from
+  the original hadiya_2.html <style> block. All design tokens (--cream,
+  --ink, --font-display, etc.), the hero slider, nav, customize sheet,
+  and shop/product-card styles live here so visual output stays identical
+  to the approved design.
+*/
+@import "../styles/tokens.css";
